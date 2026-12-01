@@ -5,23 +5,23 @@
 class Gremlins < Formula
   desc "A mutation testing tool for Go."
   homepage "https://gremlins.dev"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0 License"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/go-gremlins/gremlins/releases/download/v0.6.0/gremlins_0.6.0_darwin_amd64.tar.gz"
-      sha256 "6b00937bb51a9ac994371b9835572320f1f26f4e3ffce7b212b8b85afa0a12ae"
+      url "https://github.com/go-gremlins/gremlins/releases/download/v0.7.0/gremlins_0.7.0_darwin_amd64.tar.gz"
+      sha256 "ef057b4e62c05ce3c3deebb9568506de18d5139057f6732ed749613110f9a8c6"
 
-      def install
+      define_method(:install) do
         bin.install "gremlins"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/go-gremlins/gremlins/releases/download/v0.6.0/gremlins_0.6.0_darwin_arm64.tar.gz"
-      sha256 "90de858ffad3eea5018e41cdf28747b7003966684b9420f4605eb10bdad0c301"
+      url "https://github.com/go-gremlins/gremlins/releases/download/v0.7.0/gremlins_0.7.0_darwin_arm64.tar.gz"
+      sha256 "38b70286ad1c6aa7eaeac71c3c874f989bced701bc5258b2ee5a9e8779e43a5a"
 
-      def install
+      define_method(:install) do
         bin.install "gremlins"
       end
     end
@@ -29,16 +29,16 @@ class Gremlins < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-gremlins/gremlins/releases/download/v0.6.0/gremlins_0.6.0_linux_amd64.tar.gz"
-      sha256 "b02a42e47935f891c9a411d68c07e211c7082609e79c2435b67c85ee9658c538"
-      def install
+      url "https://github.com/go-gremlins/gremlins/releases/download/v0.7.0/gremlins_0.7.0_linux_amd64.tar.gz"
+      sha256 "fea655ddc0719109637698dae8bdca4b7d286e6d3975d7db8666fac2a2664686"
+      define_method(:install) do
         bin.install "gremlins"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/go-gremlins/gremlins/releases/download/v0.6.0/gremlins_0.6.0_linux_arm64.tar.gz"
-      sha256 "686542674e54559afb7e86d6994d342c19a856cfd970c315748989537936664c"
-      def install
+      url "https://github.com/go-gremlins/gremlins/releases/download/v0.7.0/gremlins_0.7.0_linux_arm64.tar.gz"
+      sha256 "4aa8b314bee05faba5eabd237d4f2989e3da168a4f1d21f479b01c9fea7df169"
+      define_method(:install) do
         bin.install "gremlins"
       end
     end
