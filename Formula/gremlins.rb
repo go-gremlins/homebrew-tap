@@ -9,7 +9,7 @@ class Gremlins < Formula
   license "Apache-2.0 License"
 
   deprecate! date: "2026-12-01",
-             because: "has moved to a cask: brew uninstall gremlins && brew install --cask go-gremlins/tap/gremlins",
+             because: "has moved to a cask: brew uninstall gremlins && brew trust go-gremlins/tap && brew install --cask go-gremlins/tap/gremlins",
              replacement_cask: "go-gremlins/tap/gremlins"
 
   on_macos do
